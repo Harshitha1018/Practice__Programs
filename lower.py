@@ -1,0 +1,6 @@
+a=input("enter a name:")
+b=input("enter a another name:")
+a=a.lower()
+b=b.upper()
+print(a)
+print(b)
